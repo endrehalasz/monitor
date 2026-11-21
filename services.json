@@ -87,19 +87,6 @@
       ]
     },
     {
-      "id": "bitwarden",
-      "name": "Bitwarden kulcstár",
-      "items": [
-        {
-          "id": "bitwarden-api",
-          "name": "Bitwarden (EU) elérhetősége",
-          "kind": "http",
-          "url": "https://api.bitwarden.eu/alive",
-          "cadence": "10m"
-        }
-      ]
-    },
-    {
       "id": "otthon",
       "name": "Air (munkahely) és itthoni net",
       "items": [
@@ -222,6 +209,13 @@
           "id": "r2",
           "name": "Cloudflare R2",
           "kind": "r2",
+          "cadence": "10m"
+        },
+        {
+          "id": "bitwarden-api",
+          "name": "Bitwarden (EU)",
+          "kind": "http",
+          "url": "https://api.bitwarden.eu/alive",
           "cadence": "10m"
         },
         {
