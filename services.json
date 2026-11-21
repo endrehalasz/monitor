@@ -87,6 +87,19 @@
       ]
     },
     {
+      "id": "bitwarden",
+      "name": "Bitwarden kulcstár",
+      "items": [
+        {
+          "id": "bitwarden-api",
+          "name": "Bitwarden (EU) elérhetősége",
+          "kind": "http",
+          "url": "https://api.bitwarden.eu/alive",
+          "cadence": "10m"
+        }
+      ]
+    },
+    {
       "id": "otthon",
       "name": "Air (munkahely) és itthoni net",
       "items": [
