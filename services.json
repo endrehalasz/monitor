@@ -42,7 +42,7 @@
           "name": "Pályázatfigyelő",
           "kind": "http",
           "url": "https://fort-palyazatfigyelo.vercel.app/api/health",
-          "cadence": "10m"
+          "cadence": "hourly"
         },
         {
           "id": "fort-adatlap",
