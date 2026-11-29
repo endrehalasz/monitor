@@ -67,6 +67,19 @@
       ]
     },
     {
+      "id": "supremex-app",
+      "name": "Supremex App",
+      "items": [
+        {
+          "id": "supremex-app",
+          "name": "Supremex App",
+          "kind": "http",
+          "url": "https://supremex-app.vercel.app/api/health",
+          "cadence": "10m"
+        }
+      ]
+    },
+    {
       "id": "vedikus-asztro",
       "name": "Védikus Asztro",
       "items": [
