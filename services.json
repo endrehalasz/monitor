@@ -80,6 +80,19 @@
       ]
     },
     {
+      "id": "supremex-route",
+      "name": "Supremex Route",
+      "items": [
+        {
+          "id": "supremex-route",
+          "name": "Route",
+          "kind": "http",
+          "url": "https://supremex-route.vercel.app/api/health",
+          "cadence": "10m"
+        }
+      ]
+    },
+    {
       "id": "vedikus-asztro",
       "name": "Védikus Asztro",
       "items": [
@@ -199,6 +212,18 @@
           "name": "Supabase (Supremex)",
           "kind": "http",
           "urlEnv": "SB_URL_SUPREMEX",
+          "urlSuffix": "/rest/v1/",
+          "expect": [
+            200,
+            401
+          ],
+          "cadence": "10m"
+        },
+        {
+          "id": "sb-route",
+          "name": "Supabase (Route)",
+          "kind": "http",
+          "urlEnv": "SB_URL_ROUTE",
           "urlSuffix": "/rest/v1/",
           "expect": [
             200,
